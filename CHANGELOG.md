@@ -36,7 +36,7 @@ statistical layer is rebuilt on a finite-sample analysis of RealStats
   per-source false positive rates, v1 binning, certification sizes) on CPU from the released CSVs.
 - `examples/quickstart.py`, `docs/migration.md`.
 - A test suite (unit tests, doctests, paper numbers, and bit-for-bit equivalence of `--legacy`
-  with a frozen copy of v1) and a GitHub Actions workflow.
+  with a frozen copy of v1).
 - `scripts/reproduce_v1_hardcoded.sh`.
 
 ### Changed (defaults; each can be restored, see the migration guide)

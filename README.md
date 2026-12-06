@@ -14,9 +14,6 @@ This framework is generic, flexible, and training-free, making it well suited fo
 <a href="https://arxiv.org/abs/2601.18900">
   <img src="https://img.shields.io/static/v1?label=Paper&message=arXiv&color=fb5607" height="20.5">
 </a>
-<a href="https://github.com/shaham-lab/RealStats/actions/workflows/tests.yml">
-  <img src="https://github.com/shaham-lab/RealStats/actions/workflows/tests.yml/badge.svg" height="20.5">
-</a>
 
 <br>
 
@@ -407,8 +404,7 @@ pytest                      # unit tests + doctests, about 10 seconds, no GPU
 
 The suite checks every number quoted in this README, the calibration of
 the detector on synthetic data, the wiring of `stat_test.py`, and that `--legacy` reproduces the
-frozen v1 implementation ([`tests/v1_reference.py`](tests/v1_reference.py)) exactly. It runs on
-every push via GitHub Actions.
+frozen v1 implementation ([`tests/v1_reference.py`](tests/v1_reference.py)) exactly.
 
 ---
 
