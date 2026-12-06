@@ -250,13 +250,19 @@ def patch_parallel_preprocess(original_dataset, batch_size, combinations, max_wo
             for comb in combinations
         }
 
+        failed = []
         for future in tqdm(as_completed(future_to_combination), total=len(future_to_combination), desc="Processing..."):
             combination = future_to_combination[future]
             unique_id = get_unique_id(combination['patch_size'], combination['statistic'], seed)
             try:
                 results[unique_id] = future.result()
             except Exception:
+                failed.append(combination)
                 print(f"Combination {combination}, generated an exception:\n{traceback.format_exc()}")
+
+        if failed:
+            raise RuntimeError(f"{len(failed)} statistic computation(s) failed (see the tracebacks above): {failed}. "
+                               "Refusing to continue with a silently reduced set of statistics.")
 
         results = {k: v for k, v in results.items() if v is not None}
 

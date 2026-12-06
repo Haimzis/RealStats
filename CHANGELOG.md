@@ -8,6 +8,9 @@ statistical layer is rebuilt on a finite-sample analysis of RealStats
 ([`docs/migration.md`](docs/migration.md)).
 
 ### Added
+- `inference.py` fails with an explicit message when none of `--independent_keys` matches the run
+  (wrong `--seed`, patch size or statistic name); `patch_parallel_preprocess` now raises when a
+  statistic fails to compute instead of silently dropping it.
 - `realstats/`, a pure NumPy/SciPy package with the complete statistical layer:
   - `EmpiricalCDF`: exact ECDFs and two-sided p-values with random, conservative or plug-in
     tie handling, NaN propagation, and optional rank-based (conformal) p-values;
