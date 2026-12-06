@@ -469,6 +469,13 @@ def inference_multiple_patch_test(
     if dropped:
         warnings.warn(f"statistics not available on the reference images (missing or NaN) and dropped: {dropped}")
     real_population_histogram = {k: real_population_histogram[k] for k in selected}
+    if not selected:
+        raise ValueError(
+            "none of the --independent_keys could be computed on the reference images. Keys must have the form "
+            "PatchProcessing_statistic=<statistic>_patch_size=<size>_seed=<seed>, name a registered statistic, and "
+            "their patch size and seed must match --sample_size/--patch_divisors and --seed "
+            f"(keys given: {list(independent_statistics_keys_group)})."
+        )
 
     detector = RealStatsDetector(config).fit(
         real_population_histogram, image_ids=_image_ids(reference_dataset), selected=selected, n_candidates=num_candidates

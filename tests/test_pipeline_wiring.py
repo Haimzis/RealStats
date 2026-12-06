@@ -129,6 +129,15 @@ def test_pipeline_then_inference(stat_test, fake_preprocess, tmp_path):
     assert inf["report"]["n_calibration_images"] == res["report"]["n_calibration_images"]
 
 
+def test_inference_rejects_keys_that_do_not_match_the_run(stat_test, fake_preprocess):
+    rng = np.random.default_rng(2)
+    reference = FakeDataset(make_values(500, rng), "ref")
+    inference = FakeDataset(make_values(50, rng), "test")
+    wrong_seed_key = stat_test.get_unique_id(512, "S0", 38)
+    with pytest.raises(ValueError, match="none of the --independent_keys"):
+        stat_test.inference_multiple_patch_test(reference, inference, [wrong_seed_key], seed=0)
+
+
 def test_v1_keyword_arguments_still_work(stat_test, fake_preprocess):
     rng = np.random.default_rng(1)
     reference = FakeDataset(make_values(5000, rng), "ref")
