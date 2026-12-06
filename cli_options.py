@@ -25,7 +25,7 @@ def add_realstats_arguments(parser: argparse.ArgumentParser, inference_only: boo
     """Add the v2 statistical options to ``parser`` (in their own help section)."""
     g = parser.add_argument_group(
         "statistical layer (v2)",
-        "How p-values are computed, statistics selected and results certified. Defaults follow docs/theory.md; "
+        "How p-values are computed, statistics selected and results certified. Defaults follow the finite-sample analysis; "
         "--legacy reproduces v1 exactly.",
     )
     g.add_argument("--legacy", action="store_true",

@@ -22,7 +22,7 @@ Quick start::
     is_fake = det.predict(test_stats)
     print(det.format_report())
 
-See ``docs/theory.md`` for the mathematics behind each choice.
+Each choice is documented in :class:`RealStatsConfig`.
 """
 from . import diagnostics, guarantees, selection
 from .aggregation import aggregate, minp_threshold, reject

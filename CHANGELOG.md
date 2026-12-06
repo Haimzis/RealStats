@@ -4,7 +4,7 @@
 
 The statistics, datasets, caches and command-line interface of v1 are unchanged; the
 statistical layer is rebuilt on a finite-sample analysis of RealStats
-([`docs/theory.md`](docs/theory.md)). `--legacy` reproduces v1 exactly
+([`docs/migration.md`](docs/migration.md)). `--legacy` reproduces v1 exactly
 ([`docs/migration.md`](docs/migration.md)).
 
 ### Added
@@ -34,7 +34,7 @@ statistical layer is rebuilt on a finite-sample analysis of RealStats
   `--latent_noise_csv` (`pipeline.py`), and `--ensemble_test bonferroni`.
 - `reproducibility/heldout_calibration.py`: the real-image calibration study (pooled and
   per-source false positive rates, v1 binning, certification sizes) on CPU from the released CSVs.
-- `examples/quickstart.py`, `docs/theory.md`, `docs/migration.md`.
+- `examples/quickstart.py`, `docs/migration.md`.
 - A test suite (unit tests, doctests, paper numbers, and bit-for-bit equivalence of `--legacy`
   with a frozen copy of v1) and a GitHub Actions workflow.
 - `scripts/reproduce_v1_hardcoded.sh`.

@@ -67,8 +67,7 @@ class RealStatsDetector:
     Parameters
     ----------
     config : RealStatsConfig, optional
-        All statistical choices; the defaults follow the recommendations in
-        ``docs/theory.md``. Use ``RealStatsConfig.legacy()`` to reproduce v1.
+        All statistical choices; the defaults follow the finite-sample analysis. Use ``RealStatsConfig.legacy()`` to reproduce v1.
 
     Attributes (after ``fit``)
     --------------------------

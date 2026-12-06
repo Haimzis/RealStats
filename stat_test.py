@@ -8,7 +8,7 @@ This module has two layers.
 * **Statistical layer** (rewritten in v2): everything after the statistics have been
   computed is delegated to :class:`realstats.RealStatsDetector`, which splits the real
   reference images, selects the statistics, builds exact ECDFs, aggregates p-values and
-  certifies the result. See ``docs/theory.md`` and ``docs/migration.md``.
+  certifies the result. See ``docs/migration.md``.
 
 Noise seeding of randomized statistics
 --------------------------------------

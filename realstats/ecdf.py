@@ -27,7 +27,7 @@ What v2 changes, and why
   random jitter of all values would do.
 * **Outside the reference range** both tails give ``p_hat = 0``: the image is more extreme
   than every reference image and is rejected at any level. This is the resolution limit
-  behind the necessary reference-set size (Theorem 3 in ``docs/theory.md``): with ``n``
+  behind the necessary reference-set size (Theorem 3 of the analysis): with ``n``
   reference images, minimum-p RealStats cannot certify type-I errors much below ``2K / n``.
 * **NaN** statistics give NaN p-values (v1 silently mapped them to ``p_hat = 0``, "fake").
 * ``kind="conformal"`` gives rank-based p-values ``(1 + count) / (n + 1)``. They never vanish

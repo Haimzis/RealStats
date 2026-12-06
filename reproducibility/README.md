@@ -18,7 +18,7 @@ python reproducibility/heldout_calibration.py --json out.json
 ```
 
 With one statistic there is no dependence error, so this study isolates the two remaining error
-terms of the analysis ([`docs/theory.md`](../docs/theory.md)):
+terms of the analysis:
 
 * **ECDF error, no shift.** On all held-out real images (same mixture as the reference images) the
   false positive rate is 0.0497 at alpha = 0.05 (95% CI 0.0480-0.0514), 0.0101 at 0.01 and 0.0010

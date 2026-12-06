@@ -8,7 +8,7 @@ Minimum-p (Sidak-Tippett), the default
     which is about ``alpha / K``. Exactly uniform for independent uniform inputs; under
     *arbitrary* dependence its type-I error is at most ``-log(1 - alpha) = alpha + O(alpha^2)``
     (a union bound), and its finite-sample guarantee needs a reference set that grows only
-    linearly in ``K / alpha`` (Theorem 2 in ``docs/theory.md``). Powerful when a fake image is
+    linearly in ``K / alpha`` (Theorem 2 of the analysis). Powerful when a fake image is
     extreme under at least one statistic.
 
 Bonferroni

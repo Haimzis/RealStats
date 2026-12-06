@@ -5,8 +5,8 @@ reference images are split, how p-values are computed, how statistics are select
 are aggregated, and how the result is certified -- is controlled by one immutable
 :class:`RealStatsConfig`.
 
-The defaults implement the recommendations of the finite-sample analysis summarized in
-``docs/theory.md``. :meth:`RealStatsConfig.legacy` reproduces the behaviour of the original
+The defaults implement the recommendations of the finite-sample analysis.
+:meth:`RealStatsConfig.legacy` reproduces the behaviour of the original
 (AISTATS 2026) release exactly, so that published numbers can be regenerated.
 
 Example

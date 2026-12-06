@@ -14,9 +14,6 @@ This framework is generic, flexible, and training-free, making it well suited fo
 <a href="https://arxiv.org/abs/2601.18900">
   <img src="https://img.shields.io/static/v1?label=Paper&message=arXiv&color=fb5607" height="20.5">
 </a>
-<a href="docs/theory.md">
-  <img src="https://img.shields.io/static/v1?label=Theory&message=guarantees&color=257de0" height="20.5">
-</a>
 <a href="https://github.com/shaham-lab/RealStats/actions/workflows/tests.yml">
   <img src="https://github.com/shaham-lab/RealStats/actions/workflows/tests.yml/badge.svg" height="20.5">
 </a>
@@ -32,7 +29,7 @@ This framework is generic, flexible, and training-free, making it well suited fo
 ## What's new in v2
 
 The statistical layer of RealStats, everything after the statistics are computed, has been
-rebuilt on a finite-sample analysis of the method ([`docs/theory.md`](docs/theory.md)). The
+rebuilt on a finite-sample analysis of the method. The
 statistics, datasets, caches and commands are unchanged.
 
 - 🎯 **Certified calibration.** Each run reports a finite-sample bound on its false positive rate
@@ -315,7 +312,7 @@ $$
 at least one statistic. The required reference set grows linearly in $K/\alpha$, which is the best
 possible order. Stouffer aggregation has no comparable guarantee: positive correlation among its
 p-values inflates its false positive rate (0.086 instead of 0.05 for $K=10$ statistics with average
-correlation 0.05). Details, proofs sketches and all numbers: [`docs/theory.md`](docs/theory.md).
+correlation 0.05).
 
 | $K$ ($\alpha=\delta=0.05$, excess $\alpha/2$) | uniform analysis | tail-sensitive (v2 certificate) | necessary |
 |---|---|---|---|
@@ -394,7 +391,6 @@ Want to plug in a new statistic? Follow these steps:
 | [`processing/`](processing) | Concrete implementations for RIGID-style perturbation statistics and manifold curvature features. |
 | [`datasets_factory.py`](datasets_factory.py), [`data_utils.py`](data_utils.py) | Dataset wiring, generator-specific splits, JPEG corruption transforms and patch extraction. |
 | [`utils.py`](utils.py) | Seeding and dataset helpers; the v1 statistical functions, kept for compatibility. |
-| [`docs/theory.md`](docs/theory.md) | What is guaranteed, under which conditions, and where each condition lives in the code. |
 | [`docs/migration.md`](docs/migration.md) | Every change from v1, and how to restore it. |
 | [`reproducibility/`](reproducibility) | Released splits and manifold-bias scores; `heldout_calibration.py` reproduces the real-data calibration study. |
 | [`examples/quickstart.py`](examples/quickstart.py) | A tour of the statistical layer on synthetic statistics. |
@@ -409,7 +405,7 @@ pip install -r requirements-dev.txt
 pytest                      # unit tests + doctests, about 10 seconds, no GPU
 ```
 
-The suite checks every number quoted in [`docs/theory.md`](docs/theory.md), the calibration of
+The suite checks every number quoted in this README, the calibration of
 the detector on synthetic data, the wiring of `stat_test.py`, and that `--legacy` reproduces the
 frozen v1 implementation ([`tests/v1_reference.py`](tests/v1_reference.py)) exactly. It runs on
 every push via GitHub Actions.

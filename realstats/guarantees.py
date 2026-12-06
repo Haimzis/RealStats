@@ -1,7 +1,6 @@
 """Finite-sample guarantees and reference-set sizes for RealStats.
 
-These functions evaluate the bounds of the finite-sample analysis of RealStats (see
-``docs/theory.md`` for statements and proofs sketches). Notation:
+These functions evaluate the bounds of the finite-sample analysis of RealStats. Notation:
 
     n      number of real reference (calibration) images on which the ECDFs are computed
     K      number of selected statistics

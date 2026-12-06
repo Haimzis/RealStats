@@ -2,8 +2,7 @@
 
 v2 keeps the statistics, datasets, caching and command-line interface of v1. What changes is the
 statistical layer, everything after the statistics have been computed, which now lives in the
-`realstats/` package and follows the finite-sample analysis summarized in
-[`theory.md`](theory.md).
+`realstats/` package and follows a finite-sample analysis of the method.
 
 ## TL;DR
 
